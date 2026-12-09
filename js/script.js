@@ -41,7 +41,7 @@ var rot=['-3deg','2.5deg','-2deg'],wall=$('#wall');
 caps.forEach(function(c,i){
   var f=document.createElement('figure');f.className='polaroid';
   f.style.setProperty('--r',rot[i]);f.style.setProperty('--i',i);
-  var img=new Image();img.alt='Chat memory '+(i+1);img.src='images/chat'+(i+1)+'.png';img.loading='lazy';
+  var img=new Image();img.alt='Chat memory '+(i+1);img.src='images/chat'+(i+1)+'.jpg';img.loading='lazy';
   img.onerror=function(){var p=document.createElement('div');p.className='ph';
     p.innerHTML='<b>♡</b><span>our chat goes here</span>';img.replaceWith(p)};
   var cap=document.createElement('figcaption');cap.textContent=c;

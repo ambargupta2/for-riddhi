@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fbe4ec">
+<title>For Riddhiii, With Love</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="room" aria-hidden="true">
+  <div class="lights" id="lights"></div>
+  <div class="stars" id="stars"></div>
+  <div class="hearts" id="hearts"></div>
+</div>
+
+<main id="app">
+
+<!-- 1 OPENING -->
+<section class="screen active" id="s1">
+  <svg class="teddy" viewBox="0 0 200 210" aria-hidden="true">
+    <circle cx="45" cy="45" r="26" fill="#d9a07a"/><circle cx="45" cy="45" r="14" fill="#f5c9c0"/>
+    <circle cx="155" cy="45" r="26" fill="#d9a07a"/><circle cx="155" cy="45" r="14" fill="#f5c9c0"/>
+    <ellipse cx="100" cy="165" rx="52" ry="42" fill="#d9a07a"/>
+    <ellipse cx="100" cy="172" rx="30" ry="26" fill="#f6dcc4"/>
+    <circle cx="100" cy="90" r="58" fill="#e3b08a"/>
+    <ellipse cx="100" cy="108" rx="24" ry="19" fill="#f6dcc4"/>
+    <circle cx="80" cy="84" r="5.5" fill="#5b3a3a"/><circle cx="120" cy="84" r="5.5" fill="#5b3a3a"/>
+    <ellipse cx="100" cy="100" rx="7" ry="5" fill="#5b3a3a"/>
+    <path d="M92 112q8 7 16 0" stroke="#5b3a3a" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <circle cx="68" cy="102" r="8" fill="#f5a9bd" opacity=".6"/><circle cx="132" cy="102" r="8" fill="#f5a9bd" opacity=".6"/>
+    <path d="M100 150c-14-12-26-1-14 10l14 12 14-12c12-11 0-22-14-10z" fill="#f48fb1" transform="translate(0 -6) scale(.9) translate(11 8)"/>
+  </svg>
+  <p class="typed" id="typed" aria-live="polite"></p>
+  <button class="btn" id="startBtn" hidden>Okay, show me! ♡</button>
+</section>
+
+<!-- 2 INTRO -->
+<section class="screen" id="s2">
+  <h1 class="hand big">Achhaaa, toh madam aa hi gayi! 🎀</h1>
+  <p class="lead">Waise, kuch special toh nahi hai... bas socha tumhe thoda sa smile karwa doon.</p>
+  <button class="btn next">Continue</button>
+</section>
+
+<!-- 3 CHATS -->
+<section class="screen" id="s3">
+  <h2 class="hand">Little moments, framed</h2>
+  <div class="wall" id="wall"></div>
+  <button class="btn next">Continue</button>
+</section>
+
+<!-- 4 GIFTS -->
+<section class="screen" id="s4">
+  <h2 class="hand">Five little reasons</h2>
+  <p class="sub">Tap a gift to open it. <span id="count">0 of 5 opened</span></p>
+  <div class="gifts" id="gifts"></div>
+  <button class="btn next">Continue</button>
+</section>
+
+<!-- 5 LOVE -->
+<section class="screen" id="s5">
+  <h2 class="hand big">How much do you love me? 👀</h2>
+  <button class="btn big-btn" id="loveBtn">Tap to answer</button>
+  <p class="reply" id="loveReply" aria-live="polite">&nbsp;</p>
+  <button class="btn ghost next">Continue</button>
+</section>
+
+<!-- 6 MISS -->
+<section class="screen" id="s6">
+  <button class="float-btn" id="missBtn">Tap if you miss me 🥺</button>
+  <p class="reply" id="missReply" aria-live="polite">&nbsp;</p>
+  <button class="btn ghost next">Continue</button>
+</section>
+
+<!-- 7 FINAL -->
+<section class="screen final" id="s7">
+  <h1 class="fade f1 hand big">I'm really glad you exist, Riddhiii.</h1>
+  <p class="fade f2 lead">Keep smiling, keep being your adorable self. And never forget how special you are.</p>
+  <p class="fade f3 sign">With love, Ambar. ❤️</p>
+  <button class="btn ghost fade f4" id="replay">Read it again ♡</button>
+</section>
+
+</main>
+
+<div class="modal" id="modal" hidden>
+  <div class="card" role="dialog" aria-modal="true" aria-label="Gift message">
+    <div class="spark" id="spark"></div>
+    <p id="giftMsg"></p>
+    <button class="btn" id="closeGift">Close &amp; pick another</button>
+  </div>
+</div>
+<script src="js/script.js"></script>
+</body>
+</html>
